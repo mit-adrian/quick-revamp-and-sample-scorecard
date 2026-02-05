@@ -1,5 +1,7 @@
 import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
+import { About } from "./components/About";
+import { Services } from "./components/Services";
 import { InteractiveAudit } from "./components/InteractiveAudit";
 import { WhatWeAssess } from "./components/WhatWeAssess";
 import { ResultsShowcase } from "./components/ResultsShowcase";
@@ -18,9 +20,15 @@ export default function App() {
         {" "}
         {/* Add padding for fixed navbar */}
         <Hero />
-        <InteractiveAudit />
+        <About />
+        <Services />
+        <div id="health-quiz">
+          <InteractiveAudit />
+        </div>
         <WhatWeAssess />
-        <ResultsShowcase />
+        <div id="case-studies">
+          <ResultsShowcase />
+        </div>
         <TrustSection />
         <ServiceTiers />
         <ContentHub />
